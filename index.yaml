@@ -2,6 +2,21 @@ apiVersion: v1
 entries:
   cloudtty:
   - apiVersion: v2
+    appVersion: 0.9.0
+    created: "2026-12-28T08:24:52.34988105Z"
+    description: A Helm chart for cloudshell
+    digest: 45bd53b0b605a99e3b84a4eab23f30a3cea4b091580a60e9d57e52869a9ffe84
+    maintainers:
+    - name: cloudtty
+      url: https://github.com/cloudtty/cloudtty
+    name: cloudtty
+    sources:
+    - https://github.com/cloudtty/cloudtty
+    type: application
+    urls:
+    - https://github.com/flpanbin/cloudtty-fork/releases/download/cloudtty-0.9.0/cloudtty-0.9.0.tgz
+    version: 0.9.0
+  - apiVersion: v2
     appVersion: 0.8.13
     created: "2026-12-28T07:00:53.823618243Z"
     description: A Helm chart for cloudshell
@@ -16,4 +31,4 @@ entries:
     urls:
     - https://github.com/flpanbin/cloudtty-fork/releases/download/cloudtty-0.8.13/cloudtty-0.8.13.tgz
     version: 0.8.13
-generated: "2026-12-28T07:00:53.823627187Z"
+generated: "2026-12-28T08:24:52.349889163Z"
